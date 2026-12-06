@@ -4,7 +4,7 @@ layout: default
 keywords: "tournament day info"
 ---
 
-_Last updated: December 1, 2026_
+_Last updated: December 5, 2026_
 
 ## Teams
 

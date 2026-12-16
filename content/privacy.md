@@ -25,6 +25,12 @@ Our sites use “cookies” in order to improve the browsing experience. You can
 
 Our sites may use webforms forms. These forms require users to give their name, email address, and school. Contact information from the registration form is used only to run the MIT Science Olympiad invitational for which it was collected and will not be sold to or shared with any third party outside of MIT Science Olympiad.
 
+### Text Messages (SMS)
+
+Coaches and team advisers may choose to give a mobile number to receive text messages about the tournament, as described in the [Text Message Terms](#text-message-terms) below. Mobile numbers are used only to send those messages.
+
+**We do not sell, rent or share mobile numbers or text-message opt-in information with third parties or affiliates for marketing or promotional purposes.** Opt-in data and consent are not shared with anyone, except the text-message provider that delivers our messages on our behalf.
+
 ### Google Analytics
 
 We use Google Analytics to gather statistics for portions of our websites. The information gathered will be used to improve web services for visitors. Google Analytics uses a browser cookie for statistical analysis related to your browsing behavior on these websites. If you choose, you can opt out by turning off cookies in the preferences settings in your browser, or download and install [Google Analytics Opt-out Browser Add-on](http://tools.google.com/dlpage/gaoptout). For more information on Google Analytics, please visit [here](https://www.google.com/analytics/).
@@ -41,13 +47,29 @@ We use Google Analytics to gather statistics for portions of our websites. The i
 
 -   Our sites will not distribute or sell personal information to third-party organizations.
 
+## Text Message Terms
+
+MIT Science Olympiad sends text messages about its tournament to the adult coaches and team advisers who ask for them.
+
+-   **Program:** MIT Science Olympiad tournament updates.
+-   **Who gets them:** adult coaches and advisers of registered teams who opt in, never students.
+-   **What they're about:** the tournament day and the days just before it: check-in times and places, schedule and room changes, delays, and weather or emergency notices. No marketing or promotions.
+-   **How often:** message frequency varies: up to about 10 messages on the tournament day, and a few in the week before it.
+-   **Opting in:** you opt in by giving your mobile number and ticking the box agreeing to text messages when your team registers. Agreeing is optional and isn't a condition of taking part in the tournament. Everything we send by text is also sent by email or posted in ISOTOPE, our tournament website.
+-   **Opting out:** reply **STOP** to any message to stop receiving them. You'll get one message confirming you've opted out, and no more after that.
+-   **Help:** reply **HELP** for help, or email [scioly@mit.edu](mailto:scioly@mit.edu). Other replies aren't read.
+-   **Costs:** message and data rates may apply, depending on your mobile plan.
+-   **Delivery:** carriers aren't liable for delayed or undelivered messages.
+
 ## Storing of Collected Information
 
--   Our sites are hosted and collected data are stored at Heroku. You can review Heroku’s security information [here](https://www.heroku.com/policy/security).
+-   This website (scioly.mit.edu) is hosted on GitHub Pages and doesn't store information you submit.
+-   Registration and tournament information, including what you submit through ISOTOPE, our tournament website, is stored with Google Firebase (Google Cloud). You can review Firebase's privacy and security information [here](https://firebase.google.com/support/privacy).
+-   Text messages are sent through Twilio, which receives only the mobile numbers and messages it delivers for us.
 
 ## Privacy Statement Revisions
 
-This Privacy Statement was last revised on January 13, 2022. We may change this Privacy Statement at any time and for any reason. We encourage you to review this Privacy Statement each time you visit the web site.
+This Privacy Statement was last revised on December 16, 2026. We may change this Privacy Statement at any time and for any reason. We encourage you to review this Privacy Statement each time you visit the web site.
 
 If we make a significant change to our Privacy Statement, we will post a notice on the homepage of our web site for a period of time after the change is made.
 

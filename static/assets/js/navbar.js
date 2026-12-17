@@ -1,25 +1,22 @@
 // @ts-check
 
 var outerHeaders = {
+    Updates: [],
     Registration: [],
-    "Tournament Info": [
-        "About",
+    Tournament: [
+        "About the Tournament",
         "Tournament Day Info",
-        "Tournament Policies",
         "Events",
-        "Volunteer",
+        "Rules & Policies",
         "Awards Ceremony",
         "Results",
     ],
-    Logistics: ["Required Materials", "Travel", "Health and Safety"],
-    Sponsors: [],
-    Updates: [],
-    Blogs: [],
+    Logistics: ["Travel", "Health and Safety", "FAQ"],
+    "Get Involved": ["Event Supervisors", "Volunteer", "Sponsors"],
     "About Us": [
         "The Team",
-        "Event Supervisors",
+        "Blogs",
         "Contact Us",
-        "Frequently Asked Questions",
         "Archives",
     ],
 };
@@ -27,25 +24,24 @@ var outerHeaders = {
 const base = "/";
 
 var links = {
-    About: "about",
+    "About the Tournament": "about",
     Archives: "archives",
     "Awards Ceremony": "awards-ceremony",
     Results: "results",
     "Contact Us": "contact-us",
     "Event Info": "event-info",
     "Event Supervisors": "event-supervisors",
-    "Frequently Asked Questions": "frequently-asked-questions",
+    FAQ: "frequently-asked-questions",
     Events: "event-info",
     "Health and Safety": "health-and-safety",
     "Tournament Day Info": "tournament-day-info",
     Registration: "registration",
     "The Team": "the-team",
-    "Tournament Policies": "tournament-policies",
+    "Rules & Policies": "tournament-policies",
     Sponsors: "sponsors",
     Updates: "updates",
     "Privacy Policy": "privacy",
     Travel: "travel",
-    "Required Materials": "required-materials",
     Blogs: "blogs",
     Volunteer: "volunteer",
 };

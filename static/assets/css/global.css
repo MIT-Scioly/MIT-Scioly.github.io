@@ -90,6 +90,16 @@ a:hover {
 	color: #c4c4c4;
 }
 
+/* Links in page body text use the page-title cyan. The navbar and footer sit
+   outside .section, so they keep their own colors; buttons and blog cards are excluded. */
+.section a:where(:not(.call-to-action, .blog-bubble)) {
+	color: #12bbee;
+}
+
+.section a:where(:not(.call-to-action, .blog-bubble)):hover {
+	color: #c4c4c4;
+}
+
 ol {
 	list-style-type: decimal;
 	padding-left: 1em;
@@ -138,6 +148,7 @@ p {
 
 /* Remove underline from post-titles which act as permalinks */
 .post-title a {
+	color: inherit;
 	text-decoration: none;
 }
 

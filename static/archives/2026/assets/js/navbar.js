@@ -18,7 +18,7 @@ var outerHeaders = {
     "About Us": ["The Team", "Event Supervisors", "Contact Us", "Archives"],
 };
 
-const base = "/";
+const base = "/archives/2026/";
 
 var links = {
     About: "about",
@@ -58,7 +58,7 @@ if (!document.getElementById("homepage-nav")) {
     logo.className = "navbar-item";
     logo.href = base;
     logo.innerHTML =
-        '<img src="/assets/images/logo.svg" width="80px" height="60px" style="vertical-align: middle;">';
+        '<img src="/archives/2026/assets/images/logo.svg" width="80px" height="60px" style="vertical-align: middle;">';
     navBrand.appendChild(logo);
     // var navLogo = document.createElement("li");
     // navLogo.className = "navbar-logo";

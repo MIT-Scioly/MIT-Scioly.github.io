@@ -16,7 +16,7 @@ var outerHeaders = {
     "About Us": ["The Team", "Event Supervisors", "Contact Us", "Archives"],
 };
 
-const base = "./";
+const base = "/archives/2025/";
 
 var links = {
     About: "about.html",

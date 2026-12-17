@@ -25,5 +25,5 @@ custom_js:
 <div class="container title">
   <h1 class="is-size-2-mobile">MIT Science Olympiad</h1>
   <h2 class="is-size-2 is-size-4-mobile">January 23, 2027</h2>
-  <a href="about" class="call-to-action">Tournament Information</a>
+  <a href="/volunteer/" class="call-to-action">Volunteer Info</a>
 </div>
